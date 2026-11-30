@@ -1,28 +1,50 @@
-# Sales Analysis Using Power BI
+Sales Analysis Dashboard using Power BI
 
-This project focuses on analyzing sales data using Microsoft Power BI to gain valuable business insights and support data-driven decision-making.
+1. Project Overview
 
-The main objective of this project is to understand sales performance, identify business trends, evaluate product performance, and analyze revenue across different regions, categories, and customers.
+This project focuses on analyzing sales data using Microsoft Power BI. The main objective is to understand sales performance, identify business trends, and generate meaningful insights through interactive dashboards.
 
-In this project, I worked on data cleaning, data transformation, data modeling, and data visualization using Power BI. I created interactive dashboards with different charts, graphs, KPI cards, and slicers to make the analysis more effective and user-friendly.
+2. Objectives
 
-**Key Analysis Performed:**
-- Total Sales and Revenue Analysis
-- Region-wise Sales Performance
-- Category-wise and Product-wise Sales Analysis
-- Customer-wise Sales Analysis
-- Monthly and Yearly Sales Trends
-- Quantity and Profit Analysis
-- Identification of Top-Performing Products and Regions
+- Analyze total sales and quantity.
+- Identify top-performing products.
+- Compare regional sales performance.
+- Understand monthly sales trends.
+- Analyze customer purchasing patterns.
+- Support better business decisions.
 
-**Tools & Technologies Used:**
+3. Tools & Technologies
+
 - Microsoft Power BI
+- Microsoft Excel
 - Power Query
-- DAX (Data Analysis Expressions)
-- Data Visualization
+- DAX
 
-**Project Outcome:**
+4. Data Cleaning
 
-The dashboard provides a clear overview of overall sales performance and helps identify important business trends, profitable products, and high-performing regions. It enables businesses to make better decisions, improve sales strategies, and monitor their performance effectively.
+- Removed duplicate records.
+- Handled missing values.
+- Changed data types.
+- Removed unnecessary columns.
+- Prepared data for analysis.
 
-This project demonstrates my practical knowledge of Power BI, data analysis, dashboard development, and business intelligence.
+5. Dashboard Features
+
+- Total Sales KPI
+- Total Quantity KPI
+- Sales by Region
+- Sales by Category
+- Monthly Sales Trend
+- Customer Analysis
+- Interactive Slicer
+
+6. Key Insights
+
+- Identified top-performing regions.
+- Analyzed sales trends across months.
+- Compared product category performance.
+- Evaluated customer purchasing behavior.
+
+7. Conclusion
+
+This Power BI project helped me develop practical skills in data cleaning, data transformation, DAX calculations, data visualization, and business analysis. The dashboard provides useful insights to support data-driven business decisions.
